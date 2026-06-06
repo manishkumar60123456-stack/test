@@ -26,17 +26,6 @@ class LinkedList
 			current=current.next;
 		}
 	}
-	void count()
-	{
-		int c=0;
-		Node current=head;
-		while(current!=null)
-		{
-			c++;
-			current=current.next;
-		}
-		System.out.println("The number of nodes is:"+c);
-	}
 	void check(int val)
 	{
 		Node current=head;
