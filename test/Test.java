@@ -37,20 +37,6 @@ class LinkedList
 		}
 		System.out.println("The number of nodes is:"+c);
 	}
-	void check(int val)
-	{
-		Node current=head;
-		while(current!=null)
-		{
-			if(current.data==val)
-			{
-				System.out.println("Exist");
-				return;
-			}
-			current=current.next;
-		}
-		System.out.println("Does not exist");
-	}
 	void addfirst(int data)
 	{
 		Node newnode=new Node(data)
